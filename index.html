@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motorcycle Export Plan: HS 871120</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090B;--panel:#141418;--panel2:#1B1B21;--line:#2A2A31;--text:#E9EAEE;--muted:#9A9DA8;--chrome:linear-gradient(180deg,#F4F5F7 0%,#B9BDC6 45%,#7C818B 55%,#D7DAE0 100%);--steel:linear-gradient(90deg,#5E636C,#D9DCE2 50%,#5E636C);--amber:#FFB020;--red:#FF4D3D;--green:#3DDC97;}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.5}
+body{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.018) 0 2px,transparent 2px 6px),radial-gradient(circle at 80% -10%,#26262E 0,transparent 55%);}
+h1,h2,h3,.disp{font-family:Rajdhani,Inter,sans-serif;letter-spacing:.5px;margin:0}
+.chrome{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+a{color:var(--amber)}
+.wrap{max-width:1320px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+header h1{font-size:44px;font-weight:700;line-height:1.05}
+.who{color:#D7DAE0;font-weight:600;font-size:14px;margin:4px 0 8px;letter-spacing:.3px}
+.sub{color:var(--muted);max-width:760px;margin-top:8px}
+.tag{display:inline-block;font-family:Rajdhani;font-weight:700;font-size:13px;letter-spacing:3px;color:var(--amber);text-transform:uppercase}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--panel2);color:var(--text);border:1px solid #3A3A44;border-radius:8px;padding:8px 14px;font-weight:600}
+.btn:hover{border-color:#8A8F98}
+.btn.on{background:var(--amber);color:#111;border-color:var(--amber)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;margin-top:22px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.cluster{position:static!important}}
+nav.steps{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+nav.steps a{text-decoration:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;background:var(--panel)}
+nav.steps a b{color:var(--amber);margin-right:4px}
+section.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:18px;overflow:hidden}
+section.card>.bar{height:4px;background:var(--steel)}
+.inner{padding:20px 22px}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.sh .n{font-family:Rajdhani;font-size:34px;font-weight:700;line-height:1}
+.sh h2{font-size:24px;font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.tile{flex:1 1 180px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px}
+.tile .v{font-family:Rajdhani;font-size:30px;font-weight:700;line-height:1.1}
+.code{display:flex;gap:0;flex-wrap:wrap;margin:6px 0 10px}
+.code>div{flex:1 1 150px;padding:12px 14px;border:1px solid var(--line);background:var(--panel2)}
+.code>div:first-child{border-radius:10px 0 0 10px}.code>div:last-child{border-radius:0 10px 10px 0}
+.code .d{font-family:Rajdhani;font-size:28px;font-weight:700}
+.code .hl{background:linear-gradient(180deg,#2A2418,#1B1B21);border-color:#6B5320}
+.code .hl .d{color:var(--amber)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--muted);font-weight:600;border-bottom:1px solid #3A3A44;padding:8px 8px;font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+td:first-child{white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.win td{background:rgba(255,176,32,.09)}
+.flag{display:inline-block;vertical-align:middle;margin-right:8px;border-radius:2px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.rw{display:grid;grid-template-columns:200px 1fr 96px;gap:12px;align-items:center;margin:8px 0}
+.rw.two{grid-template-columns:110px 1fr 52px}
+@media(max-width:600px){.rw{grid-template-columns:1fr 90px}.rw label{grid-column:1/-1}}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:linear-gradient(90deg,#3A3A44,#6B7078);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#A8ADB6 55%,#5E636C);border:1px solid #222;cursor:pointer;box-shadow:0 0 0 3px rgba(255,176,32,.25)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#A8ADB6 55%,#5E636C);border:1px solid #222;cursor:pointer}
+input[type=number]{width:100%;background:#0E0E11;color:var(--text);border:1px solid #3A3A44;border-radius:6px;padding:6px 8px;font:inherit;font-weight:600}
+.out{font-family:Rajdhani;font-size:20px;font-weight:700;color:var(--amber);text-align:right}
+.bars div{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;margin:7px 0}
+.bars s{display:block;height:14px;border-radius:4px;background:linear-gradient(90deg,#4A4E56,#A8ADB6);text-decoration:none}
+.bars .w s{background:linear-gradient(90deg,#B37400,var(--amber))}
+.bars em{font-style:normal;font-family:Rajdhani;font-weight:700;font-size:18px;text-align:right}
+.callout{border-left:3px solid var(--amber);background:var(--panel2);padding:12px 14px;border-radius:0 8px 8px 0;margin-top:12px}
+.callout.bad{border-color:var(--red)}.callout.good{border-color:var(--green)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.two-col{grid-template-columns:1fr}}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700}
+.p-good{background:rgba(61,220,151,.15);color:var(--green)}.p-mid{background:rgba(255,176,32,.15);color:var(--amber)}.p-bad{background:rgba(255,77,61,.15);color:var(--red)}
+.neg{color:var(--red)}.pos{color:var(--green)}
+.chk label{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line)}
+.chk input{width:18px;height:18px;accent-color:var(--amber)}
+/* cluster */
+.cluster{position:sticky;top:16px;background:linear-gradient(180deg,#1A1A20,#0F0F12);border:1px solid #3A3A44;border-radius:18px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
+.cluster .rim{height:3px;background:var(--steel);border-radius:3px;margin:-6px 0 14px}
+.cluster h3{font-size:14px;letter-spacing:3px;color:var(--muted);text-transform:uppercase}
+.mkt{display:flex;align-items:center;gap:10px;margin:8px 0 12px}
+.mkt .disp{font-size:30px;font-weight:700}
+.gauge{display:flex;justify-content:center;margin:2px 0 6px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:14px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;text-align:right;font-family:Rajdhani;font-weight:700;font-size:20px}
+.foot{margin-top:28px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div>
+<span class="tag">Trade Analytics · Export business model</span>
+<div class="who">Aditya Goyal · Roll No. DM273008 · Section 1</div>
+<h1 class="chrome">Motorcycles 50–250cc: an export plan you can ride</h1>
+<p class="sub">Six steps, from HS code to the border. Move any slider and the plan recalculates. Market evidence is from ITC Trade Map (HS 871120, 2020–25) and ITC MacMap. Firm costs and capacity are illustrative and marked as such.</p>
+</div>
+<button class="btn" id="reset" type="button">Reset to base plan</button>
+</header>
+
+<div class="grid">
+<main>
+<nav class="steps">
+<a href="#s1"><b>1</b>Product &amp; code</a><a href="#s2"><b>2</b>Edge</a><a href="#s3"><b>3</b>Market choice</a><a href="#s4"><b>4</b>How much</a><a href="#s5"><b>5</b>Money &amp; risk</a><a href="#s6"><b>6</b>Access</a>
+</nav>
+
+<section class="card" id="s1"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">01</span><h2>Product and code</h2></div>
+<div class="code">
+<div><div class="d">87</div><div class="small muted">Chapter · vehicles other than rail</div></div>
+<div><div class="d">8711</div><div class="small muted">Heading · motorcycles and cycles with auxiliary motor</div></div>
+<div class="hl"><div class="d">871120</div><div class="small muted">Piston engine, 50–250cc · comparable in every country</div></div>
+<div><div class="d">8711 20 xx</div><div class="small muted">India's national lines: check DGFT ITC-HS</div></div>
+</div>
+<p><b>What we sell:</b> commuter motorcycles of 100–160cc, shipped as CKD/SKD kits or fully built units to a distributor. <span class="muted">Trade data stops at 6 digits, so 871120 also includes scooters and mopeds in this engine band.</span></p>
+</div></section>
+
+<section class="card" id="s2"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">02</span><h2>Do we have an edge?</h2></div>
+<div class="two-col">
+<div>
+<h3 style="font-size:18px;margin-bottom:6px">Revealed comparative advantage</h3>
+<div class="rw two" style="grid-template-columns:1fr 90px"><label for="shP">India's share of world 871120 exports (%)</label><input type="number" id="shP" step="0.01" min="0" max="100"></div>
+<div class="rw two" style="grid-template-columns:1fr 90px"><label for="shW">India's share of all world exports (%)</label><input type="number" id="shW" step="0.001" min="0.01" max="100"></div>
+<div class="tile" style="margin-top:8px"><div class="small muted">RCA = <span id="rcaSum"></span></div><div class="v"><span id="rca"></span> <span class="pill" id="rcaBand"></span></div><div class="small muted">2025 Trade Map: 18.22% ÷ 1.85%. RCA was ≈ 9.1 in 2023.</div></div>
+</div>
+<div>
+<h3 style="font-size:18px;margin-bottom:6px">Price position</h3>
+<div class="rw two" style="grid-template-columns:1fr 90px"><label for="uvI">India's export price ($ a bike)</label><input type="number" id="uvI" min="100" max="5000"></div>
+<div class="rw two" style="grid-template-columns:1fr 90px"><label for="uvW">World benchmark ($ a bike)</label><input type="number" id="uvW" min="100" max="5000"></div>
+<div class="tile" style="margin-top:8px"><div class="small muted">India's price vs the benchmark</div><div class="v" id="uvRatio"></div><div class="small muted">Benchmark = average of importers reporting in units (2025), excluding 3 misreports.</div></div>
+</div>
+</div>
+<h3 style="font-size:18px;margin:16px 0 6px">Rivals (export similarity, India vs rival, HS 4-digit)</h3>
+<table><tr><th>Rival</th><th>Share of world 871120</th><th>ESI 2023</th><th>ESI 2025</th><th>Read</th></tr>
+<tbody id="rivals"></tbody></table>
+<div class="callout">India is #2 in the world, with about $3.1 bn in 2025. <b>Our edge is value-for-money volume</b>: roughly half the benchmark price per bike, at scale. China is the rival to beat.</div>
+</div></section>
+
+<section class="card" id="s3"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">03</span><h2>Score the markets</h2></div>
+<p class="muted small">Shortlist = the largest importers of 871120 by value with positive growth. Each criterion is scored 1–5 by a fixed rule: size &lt;$200 m → &gt;$800 m · growth &lt;5% → &gt;20% a year · price (India's $ a bike there) &lt;$700 → &gt;$1,000 · foothold (India's share) &lt;1% → &gt;35% · access: start at 5, minus 1 per 5 points of duty gap vs the best rival, minus 1 if more than 5 NTMs. Weights are rescaled to add up to 100%.</p>
+<div class="two-col" style="margin-top:10px">
+<div id="wts"></div>
+<div>
+<div class="row" id="presets" style="gap:8px;margin-bottom:10px"></div>
+<h3 style="font-size:22px" id="winTitle"></h3>
+<div class="bars" id="bars"></div>
+</div>
+</div>
+<div style="overflow-x:auto;margin-top:12px"><table id="ev"></table></div>
+</div></section>
+
+<section class="card" id="s4"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">04</span><h2>How much can we sell?</h2></div>
+<div class="two-col">
+<div>
+<h3 style="font-size:18px">Bottom-up: what can we ship?</h3>
+<div class="rw"><label for="upw">Bikes a week</label><input type="range" id="upw" min="50" max="2000" step="10"><input type="number" id="upwn" min="50" max="2000" step="10"></div>
+<div class="rw"><label for="wks">Weeks of supply a year</label><input type="range" id="wks" min="4" max="52" step="1"><input type="number" id="wksn" min="4" max="52" step="1"></div>
+<div class="rw"><label for="price">FOB price a bike (US$)</label><input type="range" id="price" min="500" max="1500" step="5"><input type="number" id="pricen" min="500" max="1500" step="5"></div>
+<div class="row" style="margin-top:8px"><div class="tile"><div class="small muted">Bikes in year 1</div><div class="v" id="vol"></div></div><div class="tile"><div class="small muted">Export revenue</div><div class="v" id="rev"></div></div></div>
+</div>
+<div>
+<h3 style="font-size:18px">Top-down: is that realistic?</h3>
+<p id="td"></p>
+<div class="tile"><div class="small muted">Our sales ÷ the market's imports</div><div class="v" id="shareMk"></div></div>
+<div class="callout" id="tdMsg"></div>
+<p class="small muted">Rule: under 1% → aim higher · 1–5% → believable · 5–10% → ambitious · over 10% → cut the plan.</p>
+</div>
+</div>
+</div></section>
+
+<section class="card" id="s5"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">05</span><h2>Money and risk</h2></div>
+<div class="two-col">
+<div>
+<h3 style="font-size:18px">Cost of one bike, US$ (illustrative)</h3>
+<div id="costs"></div>
+<div class="rw"><label for="fixed">Fixed costs a year (US$ '000)</label><input type="range" id="fixed" min="100" max="3000" step="25"><input type="number" id="fixedn" min="100" max="3000" step="25"></div>
+<p class="small muted">Fixed costs = homologation, dealer setup, marketing, export desk.</p>
+</div>
+<div>
+<h3 style="font-size:18px">Margin and break-even</h3>
+<div class="row"><div class="tile"><div class="small muted">Price − cost = margin</div><div class="v" id="margin"></div></div><div class="tile"><div class="small muted">Break-even</div><div class="v" id="be"></div><div class="small muted" id="bePct"></div></div></div>
+<h3 style="font-size:18px;margin-top:14px">Stress test</h3>
+<div class="rw two" style="grid-template-columns:1fr 70px"><label for="fv">Freight / FX shock: bikes lost (%)</label><input type="number" id="fv" min="0" max="90"></div>
+<div class="rw two" style="grid-template-columns:1fr 70px"><label for="fc">Freight / FX shock: extra cost ($ a bike)</label><input type="number" id="fc" min="0" max="500"></div>
+<div class="rw two" style="grid-template-columns:1fr 70px"><label for="pc">China price war: price cut (%)</label><input type="number" id="pc" min="0" max="50"></div>
+<div class="rw two" style="grid-template-columns:1fr 70px"><label for="pv">China price war: bikes lost (%)</label><input type="number" id="pv" min="0" max="90"></div>
+</div>
+</div>
+<div style="overflow-x:auto;margin-top:12px"><table id="stress"></table></div>
+</div></section>
+
+<section class="card" id="s6"><div class="bar"></div><div class="inner">
+<div class="sh"><span class="n chrome">06</span><h2>Can we get in?</h2></div>
+<p class="muted small">Pick a market to see its tariffs (MacMap, 2025–26), non-tariff measures (UNCTAD data via MacMap, 2018) and trade remedies. Then tick what is ready.</p>
+<div class="row" id="mkBtns" style="gap:8px;margin:10px 0"></div>
+<div class="two-col">
+<div id="accBox"></div>
+<div>
+<h3 style="font-size:18px">Readiness checklist</h3>
+<div class="chk" id="chk"></div>
+</div>
+</div>
+</div></section>
+
+<div class="foot">Sources: ITC Trade Map (HS 871120: exporters, importers, India's exports by market, supplier lists for 5 markets, 2020–25; all-product exports for ESI and RCA); ITC MacMap (applied tariffs, NTMs, trade remedies). Transit times are indicative, from forwarder schedules. Verify every rate in MacMap before quoting a buyer.</div>
+</main>
+
+<aside class="cluster" aria-label="Plan summary">
+<div class="rim"></div>
+<h3>Export plan · year 1</h3>
+<div class="mkt"><span id="sFlag"></span><span class="disp chrome" id="sMkt"></span></div>
+<div class="gauge"><svg id="gauge" width="260" height="190" viewBox="0 0 260 190" aria-label="Break-even as a share of plan"></svg></div>
+<dl class="kv">
+<dt>Product</dt><dd>HS 871120</dd>
+<dt>Edge (RCA · price)</dt><dd id="sEdge"></dd>
+<dt>Volume</dt><dd id="sVol"></dd>
+<dt>Revenue</dt><dd id="sRev"></dd>
+<dt>Profit (base)</dt><dd id="sProf"></dd>
+<dt>Break-even</dt><dd id="sBe"></dd>
+<dt>Worst-case profit</dt><dd id="sWorst"></dd>
+<dt>Duty for India</dt><dd id="sDuty"></dd>
+<dt>Ready for the border</dt><dd id="sReady"></dd>
+</dl>
+</aside>
+</div>
+</div>
+
+<script>
+(function(){
+const FL={
+IN:'<rect width="30" height="6.67" fill="#FF9933"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".6"/>',
+CN:'<rect width="30" height="20" fill="#DE2910"/><polygon points="6,2.5 6.7,4.5 8.9,4.6 7.1,5.9 7.8,8 6,6.7 4.2,8 4.9,5.9 3.1,4.6 5.3,4.5" fill="#FFDE00"/>',
+ID:'<rect width="30" height="10" fill="#CE1126"/><rect y="10" width="30" height="10" fill="#fff"/>',
+VN:'<rect width="30" height="20" fill="#DA251D"/><polygon points="15,4.5 16.4,8.6 20.7,8.6 17.3,11.2 18.5,15.4 15,12.9 11.5,15.4 12.7,11.2 9.3,8.6 13.6,8.6" fill="#FFFF00"/>',
+TH:'<rect width="30" height="20" fill="#A51931"/><rect y="3.33" width="30" height="13.33" fill="#F4F5F8"/><rect y="6.67" width="30" height="6.67" fill="#2D2A4A"/>',
+GT:'<rect width="10" height="20" fill="#4997D0"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#4997D0"/><circle cx="15" cy="10" r="2.4" fill="#5B9A3C"/>',
+AR:'<rect width="30" height="6.67" fill="#74ACDF"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#74ACDF"/><circle cx="15" cy="10" r="2.2" fill="#F6B40E"/>',
+PE:'<rect width="10" height="20" fill="#D91023"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#D91023"/>',
+KH:'<rect width="30" height="20" fill="#032EA1"/><rect y="5" width="30" height="10" fill="#E00025"/><rect x="11" y="8" width="8" height="5" fill="#fff"/><rect x="13.5" y="6.5" width="3" height="2" fill="#fff"/>',
+PH:'<rect width="30" height="10" fill="#0038A8"/><rect y="10" width="30" height="10" fill="#CE1126"/><polygon points="0,0 17.3,10 0,20" fill="#fff"/><circle cx="5.5" cy="10" r="2.2" fill="#FCD116"/>'};
+const flag=(c,w=24)=>`<svg class="flag" width="${w}" height="${w*2/3}" viewBox="0 0 30 20" aria-hidden="true">${FL[c]}</svg>`;
+
+const DEF={shP:18.22,shW:1.848,uvI:754,uvW:1415,upw:300,wks:50,price:860,c:[640,25,35,30,30],fixed:600,fv:10,fc:40,pc:5,pv:20,w:[25,20,20,15,20],acc:null,chk:{}};
+let S;try{S=Object.assign(JSON.parse(JSON.stringify(DEF)),JSON.parse(localStorage.getItem("moto871120")||"{}"))}catch(e){S=JSON.parse(JSON.stringify(DEF))}
+const save=()=>{try{localStorage.setItem("moto871120",JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);
+const nf=n=>Math.round(n).toLocaleString("en-US");
+const money=v=>{const a=Math.abs(v),s=v<0?"−":"";return a>=1e6?`${s}$${(a/1e6).toFixed(2)} m`:`${s}$${nf(a/1e3)}k`};
+
+// Market evidence (Trade Map 2025, MacMap). gap = India's duty minus best rival's duty (points); ntm = NTM count (null = not reported)
+const MK={
+GT:{n:"Guatemala",imp:503,g:22.9,p:860,sh:43.0,gap:0,ntm:null,accTxt:"0% = all",
+ duty:"0%",tar:[["IN","India","0% MFN"],["CN","China","0% MFN"],["ID","Indonesia","0% MFN"]],pref:"None: no FTA with India, China or Indonesia",rem:"None in force",
+ ntmTxt:"Not reported in MacMap (which isn't the same as no rules)",top:["TBT: safety and emissions conformity and certification","Licensing: importer registration or licence","SPS: treated wooden crates (ISPM-15)"],
+ route:"Nhava Sheva / Chennai → transhipment → Puerto Quetzal (Pacific), ~5–7 weeks. China reaches it in ~4–5 weeks.",risk:"China supplies ~52% and India ~43%: a two-horse race on price."},
+AR:{n:"Argentina",imp:461,g:27.8,p:972,sh:15.0,gap:0,ntm:12,accTxt:"20% = all, 12 NTMs",
+ duty:"20%",tar:[["IN","India","20% MFN"],["CN","China","20% MFN"],["ID","Indonesia","20% MFN"]],pref:"None",rem:"None in force",
+ ntmTxt:"12 measures",top:["TBT: product quality, safety and performance (2) + certification","Licensing: non-automatic import licensing (3)","Prohibitions: 2 import bans (likely used bikes); SPS prohibition (1)"],
+ route:"Nhava Sheva → Buenos Aires via transhipment; also a designated port-of-entry rule.",risk:"China supplies ~81%; payment-terms rules add FX and collection risk."},
+PE:{n:"Peru",imp:282,g:11.5,p:977,sh:25.9,gap:6,ntm:1,accTxt:"6% vs China 0%",
+ duty:"6%",tar:[["IN","India","6% MFN"],["CN","China","0% Peru–China FTA"],["ID","Indonesia","6% MFN"]],pref:"China 0% under its FTA; none for India",rem:"None in force",
+ ntmTxt:"1 measure",top:["TBT: conformity assessment (B890)","Licensing: none reported","SPS: none reported"],
+ route:"Nhava Sheva → Callao via transhipment.",risk:"China's 6-point duty edge; India's share ~26%."},
+KH:{n:"Cambodia",imp:473,g:22.3,p:749,sh:0.1,gap:7,ntm:null,accTxt:"7% vs Thailand 0%",
+ duty:"7% (pref.)",tar:[["IN","India","7% (ASEAN–India) vs 15% general"],["CN","China","15% general"],["TH","Thailand","0% ASEAN"]],pref:"India 7% under ASEAN–India; Thailand 0% under ASEAN",rem:"None in force",
+ ntmTxt:"No data in MacMap",top:["TBT: check registration and standards","Licensing: check","SPS: treated wooden crates"],
+ route:"Chennai → Sihanoukville via Singapore.",risk:"Thailand supplies ~77% duty-free."},
+PH:{n:"Philippines",imp:1140,g:8.5,p:650,sh:0.03,gap:30,ntm:10,accTxt:"30% vs Indonesia 0%",
+ duty:"30%",tar:[["IN","India","30% MFN"],["CN","China","28% RCEP"],["ID","Indonesia","0% ASEAN"]],pref:"Indonesia 0% (ASEAN), China 28% (RCEP); none for India",rem:"None in force",
+ ntmTxt:"10 measures",top:["TBT: labelling and inspection","Licensing: non-automatic licensing (3 measures)","Prohibition: used or remanufactured goods"],
+ route:"Chennai → Manila via Singapore or Port Klang.",risk:"Indonesia supplies ~88% duty-free; mirror-data gap with India's figures."}};
+const ORD=["GT","AR","PE","KH","PH"];
+const band=(x,c)=>{for(let i=0;i<c.length;i++)if(x<c[i])return i+1;return 5};
+const score=k=>{const m=MK[k];let a=5-Math.ceil(m.gap/5)-((m.ntm||0)>5?1:0);a=Math.max(1,a);return[band(m.imp,[200,350,500,800]),band(m.g,[5,10,15,20]),band(m.p,[700,800,900,1000]),band(m.sh,[1,10,20,35]),a]};
+const CRIT=["Size","Growth","Price","Foothold","Access"];
+const PRE={"Base":[25,20,20,15,20],"Risk-averse":[15,15,20,20,30],"Size-seeker":[50,10,15,10,15]};
+const COSTN=["Manufacturing (ex-factory)","CKD packing and crating","Inland freight and port","Homologation and warranty provision","Risk buffer"];
+const CHK=["IEC registration and export desk set up","Distributor agreement signed in the target market","Homologation / type approval filed","Importer licence or registration confirmed","CKD kits packed in ISPM-15 crates","Spare-parts and service plan agreed","Shipping line contract with a freight clause","Payment secured (LC or credit insurance)"];
+const RIV=[["CN","China","~53%",41.1,44.8],["ID","Indonesia","~9%",28.4,31.0],["VN","Vietnam","~6%",31.0,34.6]];
+
+// build controls
+const bindNum=(id)=>{const b=$(id);b.value=S[id];b.addEventListener("change",e=>{let v=+e.target.value;v=Math.min(+b.max,Math.max(+b.min,isNaN(v)?+b.min:v));S[id]=v;b.value=v;render()})};
+["shP","shW","uvI","uvW","fv","fc","pc","pv"].forEach(bindNum);
+const bindPair=(id)=>{const a=$(id),b=$(id+"n");const set=v=>{S[id]=+v;a.value=S[id];b.value=S[id];render()};a.value=S[id];b.value=S[id];a.addEventListener("input",e=>set(e.target.value));b.addEventListener("change",e=>{let v=+e.target.value;v=Math.min(+b.max,Math.max(+b.min,isNaN(v)?+b.min:v));set(v)})};
+["upw","wks","price","fixed"].forEach(bindPair);
+$("costs").innerHTML=COSTN.map((n,i)=>`<div class="rw"><label for="c${i}">${n}</label><input type="range" id="c${i}" min="0" max="${i?200:1200}" step="5"><input type="number" id="c${i}n" min="0" max="${i?200:1200}" step="5" aria-label="${n}"></div>`).join("");
+COSTN.forEach((n,i)=>{const a=$("c"+i),b=$("c"+i+"n");const set=v=>{S.c[i]=+v;a.value=v;b.value=v;render()};a.value=S.c[i];b.value=S.c[i];a.addEventListener("input",e=>set(e.target.value));b.addEventListener("change",e=>set(Math.min(+b.max,Math.max(0,+e.target.value||0))))});
+$("wts").innerHTML="<h3 style='font-size:18px'>Your weights</h3>"+CRIT.map((n,i)=>`<div class="rw two"><label for="w${i}">${n}</label><input type="range" id="w${i}" min="0" max="60" step="5"><b class="out"><span id="w${i}v"></span>%</b></div>`).join("");
+CRIT.forEach((n,i)=>{const a=$("w"+i);a.value=S.w[i];a.addEventListener("input",e=>{S.w[i]=+e.target.value;render()})});
+$("presets").innerHTML=Object.keys(PRE).map(k=>`<button type="button" class="btn" data-p="${k}">${k}</button>`).join("");
+$("presets").addEventListener("click",e=>{const k=e.target.dataset.p;if(!k)return;S.w=PRE[k].slice();CRIT.forEach((n,i)=>$("w"+i).value=S.w[i]);render()});
+$("mkBtns").innerHTML=ORD.map(k=>`<button type="button" class="btn" data-m="${k}">${flag(k,20)}${MK[k].n}</button>`).join("");
+$("mkBtns").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.acc=b.dataset.m;render()});
+$("chk").innerHTML=CHK.map((c,i)=>`<label><input type="checkbox" id="k${i}">${c}</label>`).join("");
+CHK.forEach((c,i)=>{const k=$("k"+i);k.checked=!!S.chk[i];k.addEventListener("change",()=>{S.chk[i]=k.checked;render()})});
+$("rivals").innerHTML=RIV.map(r=>`<tr><td>${flag(r[0])}<b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3].toFixed(1)}</td><td>${r[4].toFixed(1)}</td><td>${r[4]>r[3]?"Converging":"Diverging"}</td></tr>`).join("");
+$("reset").addEventListener("click",()=>{S=JSON.parse(JSON.stringify(DEF));try{localStorage.removeItem("moto871120")}catch(e){};location.reload()});
+
+const calc=()=>{
+ const rca=S.shP/S.shW,uvR=S.uvI/S.uvW;
+ const tw=S.w.reduce((a,b)=>a+b,0)||1;
+ const res=ORD.map(k=>({k,sc:score(k),s:score(k).reduce((a,v,i)=>a+v*S.w[i]/tw,0)})).sort((a,b)=>b.s-a.s);
+ const top=res[0].k,m=MK[top];
+ const vol=S.upw*S.wks,rev=vol*S.price,cost=S.c.reduce((a,b)=>a+b,0),mg=S.price-cost,fixed=S.fixed*1e3;
+ const be=mg>0?Math.ceil(fixed/mg):Infinity;
+ const shareMk=rev/(m.imp*1e6);
+ const fvF=1-S.fv/100,pvF=1-S.pv/100,pm=S.price*(1-S.pc/100)-cost;
+ const sc=[["Base","Plan as set",vol,mg],["Freight / FX shock",`${S.fv}% fewer bikes, +$${S.fc} a bike`,Math.round(vol*fvF),mg-S.fc],["China price war",`Price −${S.pc}%, ${S.pv}% fewer bikes`,Math.round(vol*pvF),pm],["Worst case","Both shocks at once",Math.round(vol*fvF*pvF),pm-S.fc]].map(([n,d,b,mm])=>({n,d,b,mm,p:b*mm-fixed}));
+ const worst=Math.min(...sc.map(x=>x.p));
+ const ready=Math.round(100*CHK.filter((c,i)=>S.chk[i]).length/CHK.length);
+ return{rca,uvR,res,top,m,vol,rev,cost,mg,fixed,be,shareMk,sc,worst,ready};
+};
+const rcaBand=r=>r<1?["no advantage","p-bad"]:r<2?["weak","p-mid"]:r<4?["medium","p-mid"]:["strong","p-good"];
+
+function gauge(pct){
+ const g=$("gauge"),cx=130,cy=130,r=100,clamp=Math.max(0,Math.min(1.5,pct)),ang=Math.PI*(1-clamp/1.5);
+ const pt=(a,rr)=>[cx+rr*Math.cos(a),cy-rr*Math.sin(a)];
+ const arc=(a0,a1,col,w)=>{const[p0x,p0y]=pt(a0,r),[p1x,p1y]=pt(a1,r);return`<path d="M${p0x} ${p0y} A${r} ${r} 0 0 1 ${p1x} ${p1y}" fill="none" stroke="${col}" stroke-width="${w}"/>`};
+ const a1=Math.PI*(1-0.5/1.5),a2=Math.PI*(1-0.8/1.5);
+ let h=`<defs><linearGradient id="nd" x1="0" x2="1"><stop offset="0" stop-color="#7C818B"/><stop offset=".5" stop-color="#F4F5F7"/><stop offset="1" stop-color="#7C818B"/></linearGradient></defs>`;
+ h+=arc(Math.PI,a1,"#3DDC97",14)+arc(a1,a2,"#FFB020",14)+arc(a2,0,"#FF4D3D",14);
+ for(let i=0;i<=6;i++){const a=Math.PI*(1-i/6),[x1,y1]=pt(a,r-14),[x2,y2]=pt(a,r-24);h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#9A9DA8" stroke-width="2"/>`}
+ const[nx,ny]=pt(ang,r-18);h+=`<line x1="${cx}" y1="${cy}" x2="${nx}" y2="${ny}" stroke="url(#nd)" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="9" fill="#D7DAE0"/>`;
+ h+=`<text x="${cx}" y="${cy+40}" text-anchor="middle" fill="#E9EAEE" font-family="Rajdhani,sans-serif" font-size="26" font-weight="700">${isFinite(pct)?Math.round(pct*100)+"%":"—"}</text><text x="${cx}" y="${cy+58}" text-anchor="middle" fill="#9A9DA8" font-family="Inter,sans-serif" font-size="11">break-even ÷ plan</text>`;
+ g.innerHTML=h;
+}
+
+function render(){
+ const R=calc();
+ $("rcaSum").textContent=`${S.shP.toFixed(2)}% ÷ ${S.shW.toFixed(3)}%`;$("rca").textContent=R.rca.toFixed(1);const rb=rcaBand(R.rca);$("rcaBand").textContent=rb[0];$("rcaBand").className="pill "+rb[1];
+ $("uvRatio").textContent=`${R.uvR.toFixed(2)}× ($${nf(S.uvI)} vs $${nf(S.uvW)})`;
+ CRIT.forEach((n,i)=>$("w"+i+"v").textContent=S.w[i]);
+ [...$("presets").children].forEach(b=>b.classList.toggle("on",PRE[b.dataset.p].join()===S.w.join()));
+ const top=R.res[0];
+ const tied=R.res.filter(r=>r.s.toFixed(2)===top.s.toFixed(2));
+ $("winTitle").innerHTML=tied.length>1
+  ?`${flag(top.k,28)}Tie at ${top.s.toFixed(2)} / 5 — ${tied.map(r=>MK[r.k].n).join(" = ")}<br><span class="muted small" style="font-weight:400">Tie broken by shortlist order, so ${MK[top.k].n} is used below. Nudge a weight to separate them.</span>`
+  :`${flag(top.k,28)}${MK[top.k].n} wins with ${top.s.toFixed(2)} / 5`;
+ $("bars").innerHTML=R.res.map((r,i)=>`<div class="${i?"":"w"}"><span>${flag(r.k,20)}${MK[r.k].n}</span><s style="width:${(r.s/5*100).toFixed(1)}%"></s><em>${r.s.toFixed(2)}</em></div>`).join("");
+ $("ev").innerHTML=`<tr><th>Market</th><th>Imports 2025</th><th>Growth (5-yr CAGR)</th><th>India $ / bike</th><th>India share</th><th>Access</th><th>Scores S·G·P·F·A</th></tr>`+ORD.map(k=>{const m=MK[k];return`<tr class="${k===top.k?"win":""}"><td>${flag(k)}<b>${m.n}</b></td><td>$${nf(m.imp)} m</td><td>+${m.g.toFixed(1)}%</td><td>$${nf(m.p)}</td><td>${m.sh<1?"~0":m.sh.toFixed(0)}%</td><td>${m.accTxt}</td><td>${score(k).join(" · ")}</td></tr>`}).join("");
+ $("vol").textContent=nf(R.vol);$("rev").textContent=money(R.rev);
+ $("td").innerHTML=`${flag(R.top)}<b>${R.m.n}</b> imports <b>$${nf(R.m.imp)} m</b> of 871120 (2025); India's share is ${R.m.sh<1?"~0":R.m.sh.toFixed(0)}%. Our plan of ${money(R.rev)} would be:`;
+ const sp=R.shareMk*100;$("shareMk").textContent=sp.toFixed(1)+"%";
+ const tm=$("tdMsg");tm.className="callout "+(sp<1?"":sp<=5?"good":sp<=10?"":"bad");tm.textContent=sp<1?"Under 1%: we can aim higher.":sp<=5?"1–5%: believable for a new entrant.":sp<=10?"5–10%: ambitious; needs a strong distributor.":"Over 10%: cut the plan, or add a second market.";
+ $("margin").innerHTML=`<span class="${R.mg>0?"":"neg"}">$${nf(R.mg)}</span>`;$("margin").title=`$${nf(S.price)} − $${nf(R.cost)}`;
+ $("be").textContent=isFinite(R.be)?nf(R.be)+" bikes":"never";
+ $("bePct").textContent=isFinite(R.be)?`${Math.round(R.be/R.vol*100)}% of the plan · cost $${nf(R.cost)} a bike`:"Margin is zero or negative";
+ $("stress").innerHTML=`<tr><th>Scenario</th><th>What happens</th><th>Bikes</th><th>Margin a bike</th><th>Contribution</th><th>− Fixed</th><th>= Profit</th></tr>`+R.sc.map(x=>`<tr${x.n==="Worst case"?' class="win"':""}><td><b>${x.n}</b></td><td>${x.d}</td><td>${nf(x.b)}</td><td>$${nf(x.mm)}</td><td>${money(x.b*x.mm)}</td><td>${money(R.fixed)}</td><td class="${x.p<0?"neg":"pos"}"><b>${money(x.p)}</b></td></tr>`).join("");
+ const ak=S.acc||R.top,a=MK[ak];
+ [...$("mkBtns").children].forEach(b=>b.classList.toggle("on",b.dataset.m===ak));
+ $("accBox").innerHTML=`<h3 style="font-size:20px;margin-bottom:8px">${flag(ak,28)}${a.n}</h3>
+ <table><tr><th>Exporter</th><th>Applied tariff</th></tr>${a.tar.map(t=>`<tr><td>${flag(t[0])}${t[1]}</td><td>${t[2]}</td></tr>`).join("")}</table>
+ <p class="small" style="margin-top:10px"><b>Preferential:</b> ${a.pref}<br><b>Trade remedies:</b> ${a.rem}<br><b>NTMs:</b> ${a.ntmTxt}</p>
+ <p class="small"><b>The three that matter</b></p><ul class="small" style="margin:0;padding-left:18px">${a.top.map(t=>`<li>${t}</li>`).join("")}</ul>
+ <div class="callout"><b>Route:</b> ${a.route}<br><b>Risk:</b> ${a.risk}</div>`;
+ $("sFlag").innerHTML=flag(R.top,40);$("sMkt").textContent=R.m.n;
+ $("sEdge").textContent=`${R.rca.toFixed(1)} · ${R.uvR.toFixed(2)}×`;
+ $("sVol").textContent=nf(R.vol)+" bikes";$("sRev").textContent=money(R.rev);
+ $("sProf").innerHTML=`<span class="${R.sc[0].p<0?"neg":"pos"}">${money(R.sc[0].p)}</span>`;
+ $("sBe").textContent=isFinite(R.be)?nf(R.be)+" bikes":"never";
+ $("sWorst").innerHTML=`<span class="${R.worst<0?"neg":"pos"}">${money(R.worst)}</span>`;
+ $("sDuty").textContent=R.m.duty;
+ $("sReady").textContent=R.ready+"%";
+ gauge(isFinite(R.be)?R.be/R.vol:1.5);
+ save();
+}
+render();
+})();
+</script>
+</body>
+</html>
